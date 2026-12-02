@@ -1,0 +1,171 @@
+{
+    "bays": [
+        {
+            "name": "Bay 1",
+            "status": "free"
+        },
+        {
+            "name": "Bay 2",
+            "status": "free"
+        },
+        {
+            "name": "Bay 3",
+            "status": "busy"
+        }
+    ],
+    "budget": 50000,
+    "operator": "Aarav",
+    "operators": [
+        {
+            "clearance": 2,
+            "name": "Aarav"
+        },
+        {
+            "clearance": 3,
+            "name": "Meera"
+        },
+        {
+            "clearance": 1,
+            "name": "Rohan"
+        }
+    ],
+    "parts": [
+        {
+            "min_clearance": 1,
+            "name": "Servo Motor",
+            "qty": 12,
+            "unit_cost": 450
+        },
+        {
+            "min_clearance": 2,
+            "name": "Actuator",
+            "qty": 10,
+            "unit_cost": 800
+        },
+        {
+            "min_clearance": 1,
+            "name": "Alloy Frame",
+            "qty": 15,
+            "unit_cost": 300
+        },
+        {
+            "min_clearance": 2,
+            "name": "Sensor Array",
+            "qty": 8,
+            "unit_cost": 650
+        }
+    ],
+    "recipe": {
+        "parts_per_unit": {
+            "actuator": 1,
+            "alloy_frame": 1,
+            "servo_motor": 1
+        },
+        "product": "synthetic arm"
+    },
+    "recipes": {
+        "drone": {
+            "alloy_frame": 1,
+            "sensor_array": 1,
+            "servo_motor": 4
+        },
+        "exoskeleton frame": {
+            "actuator": 2,
+            "alloy_frame": 3
+        },
+        "gripper": {
+            "actuator": 1,
+            "servo_motor": 1
+        },
+        "sensor unit": {
+            "sensor_array": 1,
+            "servo_motor": 1
+        },
+        "synthetic arm": {
+            "actuator": 1,
+            "alloy_frame": 1,
+            "servo_motor": 1
+        },
+        "synthetic hand": {
+            "alloy_frame": 1,
+            "sensor_array": 1,
+            "servo_motor": 1
+        },
+        "synthetic leg": {
+            "actuator": 1,
+            "alloy_frame": 1,
+            "servo_motor": 2
+        }
+    },
+    "request": "I need 5 synthetic arms in Bay 2 by tomorrow",
+    "suppliers": {
+        "actuator": [
+            {
+                "days": 2,
+                "supplier": "Standard",
+                "unit_cost": 800
+            },
+            {
+                "days": 5,
+                "supplier": "Budget",
+                "unit_cost": 650
+            },
+            {
+                "days": 1,
+                "supplier": "Express",
+                "unit_cost": 980
+            }
+        ],
+        "alloy_frame": [
+            {
+                "days": 1,
+                "supplier": "Standard",
+                "unit_cost": 300
+            },
+            {
+                "days": 4,
+                "supplier": "Budget",
+                "unit_cost": 240
+            },
+            {
+                "days": 1,
+                "supplier": "Express",
+                "unit_cost": 380
+            }
+        ],
+        "sensor_array": [
+            {
+                "days": 2,
+                "supplier": "Standard",
+                "unit_cost": 650
+            },
+            {
+                "days": 5,
+                "supplier": "Budget",
+                "unit_cost": 520
+            },
+            {
+                "days": 1,
+                "supplier": "Express",
+                "unit_cost": 790
+            }
+        ],
+        "servo_motor": [
+            {
+                "days": 2,
+                "supplier": "Standard",
+                "unit_cost": 450
+            },
+            {
+                "days": 5,
+                "supplier": "Budget",
+                "unit_cost": 380
+            },
+            {
+                "days": 1,
+                "supplier": "Express",
+                "unit_cost": 560
+            }
+        ]
+    }
+}

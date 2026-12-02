@@ -1,0 +1,6 @@
+# LabServe — Robomania '26 Synapse, Problem Statement: LabServe (MEDIUM)
+# Free tools only: Python + MCP SDK + LangGraph. No paid API, no LLM key.
+
+mcp==2.3.0
+langgraph==1.2.24
+streamlit
